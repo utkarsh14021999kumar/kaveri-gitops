@@ -4,6 +4,7 @@ kind: Kustomization
 namespace: kaveri-dev
 resources:
   - ../../base
+  - ingress.yaml
 components:
   - ../../components/without-loadgenerator
 patches:

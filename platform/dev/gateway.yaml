@@ -1,0 +1,18 @@
+# ADR-0017: platform-owned DEV ingress. Static IP kaveri-dev-gw-ip is reserved by Terraform (kaveri-platform).
+apiVersion: gateway.networking.k8s.io/v1
+kind: Gateway
+metadata:
+  name: kaveri-dev-gateway
+  namespace: kaveri-dev
+spec:
+  gatewayClassName: gke-l7-global-external-managed
+  addresses:
+    - type: NamedAddress
+      value: kaveri-dev-gw-ip
+  listeners:
+    - name: http
+      protocol: HTTP
+      port: 80
+      allowedRoutes:
+        namespaces:
+          from: Same
