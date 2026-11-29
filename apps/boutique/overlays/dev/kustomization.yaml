@@ -24,31 +24,31 @@ images:
     digest: sha256:5af80107c1eeecb484a2269b80a26d12bfa6521787da4663bd9f19f60a163483
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/adservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/adservice
-    digest: sha256:92bf52d90cd690141f2935dd7bd9700649f2c7e0a36ba7f832d2e388c47303f3
+    digest: sha256:459c08f4c74823b4c26db05733745efed00b77353bbfa75f71629fd066524c80
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/cartservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/cartservice
-    digest: sha256:d7660c2d249d9fbed1374d2054fc4c5325a8b0140bf9a34ee596882f8b9ca0fa
+    digest: sha256:548b421749699ebcbc88ee160454e7fa592d74ba5ee0478c5ddff730e7540c8e
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/checkoutservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/checkoutservice
-    digest: sha256:21f99906076d4eff0a521694c6d095d893591537e509b3bcb3db7c24152b1df4
+    digest: sha256:ee666afa9a3c1248fc76e53020c44b88f282f927ffcae19f39c46a16b5d84d72
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/currencyservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/currencyservice
-    digest: sha256:5842696966af78e10bdcd7aed3b307be8bc1d3d18f6e72f4e3269402d9012b29
+    digest: sha256:d2b2c39de49f3c1d2cc9bcee0801e95f83e27427a4a44d921d2e81d4f518f4aa
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/emailservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/emailservice
-    digest: sha256:cb19ca9b89c4351717d7b095ad11e7f7d89453c9381af39e126a7731419777ea
+    digest: sha256:d8496e163dc8305eb8c7629be169a19631bc2a5970a2ae9916db11e18c6799c3
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/frontend
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/frontend
-    digest: sha256:18493b6cfebd10bbeca00b417c7e6863d26d3a99f70bb1a061cc03e872e020fe
+    digest: sha256:0772fc4f232eff1446a85591691b9ed2ec7383dbd1045daef74df7581ef38f35
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/paymentservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/paymentservice
-    digest: sha256:398d9d8dc24ffdbd5662a4c7316656324ac527a3002c96cd7cc1c6056417c10f
+    digest: sha256:ebc52a30e65822b32c1be347955a087273aef4ee4464dff8901df5d82ffd6f1a
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/productcatalogservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/productcatalogservice
-    digest: sha256:93a55b86303718d386f4e1dfb977f2793a6a58c87d239b75b0856bd264f2a853
+    digest: sha256:d170ede6e0618b6646902a52259a98b7da7ee108e1b378e7a66ed437b12a2ec4
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/recommendationservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/recommendationservice
-    digest: sha256:5a0d76f8730ca67c414885059eb945c0c2d37c15b9bafbf75b4cc3d513e736e0
+    digest: sha256:d9281b5eab3d67b2e65ce03947b082ac60e412a3a5293c37c47c7cac3c3cb175
   - name: us-central1-docker.pkg.dev/online-boutique-ci/microservices-demo/shippingservice
     newName: asia-south1-docker.pkg.dev/vibrant-chain-514216-p4/kaveri-dev-docker/shippingservice
-    digest: sha256:6b38ec89e6fd0c881cb117f0526ca4be288376fc445ea72b13fa00f47a6934f7
+    digest: sha256:e066efdd737f9640f770cacf4aeb58782d60378dd353be21065639eb1c883bc0
